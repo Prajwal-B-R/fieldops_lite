@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "602443634859",
+    "firebase_url": "https://fieldops-lite-254a7-default-rtdb.firebaseio.com",
+    "project_id": "fieldops-lite-254a7",
+    "storage_bucket": "fieldops-lite-254a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602443634859:android:8118eb38d2a59f03c83fee",
+        "android_client_info": {
+          "package_name": "com.example.fieldops_lite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSCgyGQ0VQwVN3P4my2GvXT_l6Wxuajpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
